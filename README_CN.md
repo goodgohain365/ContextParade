@@ -60,6 +60,7 @@
 
 ### 系统要求
 - **macOS 13.0 (Ventura) 及以上**（支持 Apple Silicon 与 Intel 通用架构）
+- *希望支持 Windows 版？* 欢迎前往 [Issue #1](https://github.com/goodgohain365/ContextParade/issues/1) 点 👍 投票。
 
 ### 方式一：下载 `.dmg` 安装包（推荐）
 1. 前往 [GitHub Releases](../../releases) 下载 `ContextParade-v1.0.0-universal.dmg`。
@@ -102,14 +103,39 @@ bash build.sh
 
 ---
 
-## 通用 JSON 数据源（3 行代码接入任意工具）
+## 通用 JSON 数据源（Claude Code / Cursor / 任意脚本即接即用）
 
 在菜单栏将 **数据源** 切换为 **JSON 文件**，即可让 Claude Code、Cursor、Codex 或任意本地脚本驱动悬浮进度条。应用默认通过轻量 `mtime` 轮询监听 `~/.config/contextparade/progress.json`（可通过环境变量 `CONTEXTPARADE_PROGRESS_FILE` 自定义路径）。
+
+### 1. Claude Code（原生 `statusLine` 实时桥接 · 5 行配置）
+
+将 [`examples/claude_code_statusline.sh`](examples/claude_code_statusline.sh) 复制到 `~/.config/contextparade/` 并赋予执行权限（`chmod +x`），在 `~/.claude/settings.json` 中加入以下 5 行即可实时联动：
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "~/.config/contextparade/claude_code_statusline.sh"
+  }
+}
+```
+
+脚本直接读取 Claude Code 传入的 `context_window.used_percentage` 并原子写入 `progress.json`，仅依赖 macOS 自带 `python3`，无需安装额外工具。
+
+### 2. Cursor、Codex 或任意自定义脚本
+
+使用 [`examples/push_progress.sh`](examples/push_progress.sh) 在任意 Hook、终端脚本或定时任务中一行推送进度：
+
+```bash
+./examples/push_progress.sh 72 "Cursor · 72%"
+```
+
+或直接 3 行写入 JSON 文件：
 
 ```bash
 mkdir -p ~/.config/contextparade
 cat > ~/.config/contextparade/progress.json <<'EOF'
-{"progress": 0.72, "level": "yellow", "label": "Claude Code · 72%"}
+{"progress": 0.72, "level": "yellow", "label": "Cursor · 72%"}
 EOF
 ```
 

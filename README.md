@@ -60,6 +60,7 @@ All artwork is 100% original to this project; see [`CREDITS.md`](CREDITS.md) for
 
 ### Requirements
 - **macOS 13.0 (Ventura) or later** (Apple Silicon & Intel Universal Binary)
+- *Want a Windows version?* Vote with 👍 on [Issue #1](https://github.com/goodgohain365/ContextParade/issues/1).
 
 ### Option 1: Download `.dmg` (Recommended)
 1. Download `ContextParade-v1.0.0-universal.dmg` from the [GitHub Releases](../../releases) page.
@@ -102,14 +103,39 @@ From the menu bar icon you can also toggle **Auto by Date (Scheme B)**, **Free-F
 
 ---
 
-## Universal JSON Data Source (3-Line Integration)
+## Universal JSON Data Source (Claude Code / Cursor / Any Script)
 
-Switch **Data Source → JSON File** in the menu bar to drive ContextParade from **any** tool, agent, or script. It watches `~/.config/contextparade/progress.json` (override with environment variable `CONTEXTPARADE_PROGRESS_FILE`) using lightweight `mtime` polling.
+Switch **Data Source → JSON File** in the menu bar to drive ContextParade from **any** tool, agent, or script. It watches `~/.config/contextparade/progress.json` (override with `CONTEXTPARADE_PROGRESS_FILE`) using lightweight `mtime` polling.
+
+### 1. Claude Code (Native `statusLine` Bridge — 5 Lines)
+
+Copy [`examples/claude_code_statusline.sh`](examples/claude_code_statusline.sh) to `~/.config/contextparade/` (make it executable with `chmod +x`), then add 5 lines to `~/.claude/settings.json`:
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "~/.config/contextparade/claude_code_statusline.sh"
+  }
+}
+```
+
+It reads Claude Code's live `context_window.used_percentage` via `stdin`, atomically updates `progress.json`, and requires zero third-party dependencies (macOS built-in `python3`).
+
+### 2. Cursor, Codex, or Any Custom Script
+
+Use [`examples/push_progress.sh`](examples/push_progress.sh) from any hook, CLI wrapper, or timer:
+
+```bash
+./examples/push_progress.sh 72 "Cursor · 72%"
+```
+
+Or write the JSON file directly in 3 lines:
 
 ```bash
 mkdir -p ~/.config/contextparade
 cat > ~/.config/contextparade/progress.json <<'EOF'
-{"progress": 0.72, "level": "yellow", "label": "Claude Code · 72%"}
+{"progress": 0.72, "level": "yellow", "label": "Cursor · 72%"}
 EOF
 ```
 
