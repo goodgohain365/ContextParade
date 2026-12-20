@@ -167,6 +167,15 @@ ContextParade 启动时会合并加载内置皮肤（`ContextParade.app/Contents
 
 ---
 
+## Windows 适配与自行开发指南
+
+ContextParade 目前提供原生 macOS 13+ 安装包。由于本项目采用 **MIT 开源协议**，全部 8 套分层皮肤素材（`skins/`）、`skin.json` 骨骼配置、红绿灯阈值、公历/农历自动切肤排期及通用 `progress.json` 协议均 **100% 跨平台可复用**，**非常欢迎 Windows 用户直接基于本仓库底层资产在 Windows 环境下自行开发（含一键 AI 编程移植提示词）或提交 PR**：
+
+- 完整移植规范与 AI 编程一键启动提示词：[`docs/WINDOWS_PORT_GUIDE.md`](docs/WINDOWS_PORT_GUIDE.md)
+- 为官方 Windows 版点 👍 投票，或分享你的社区移植版：[Issue #1](https://github.com/goodgohain365/ContextParade/issues/1)
+
+---
+
 ## 开源协议与版权说明
 
 - 本项目源码与 8 套原创皮肤素材均基于 [MIT License](LICENSE) 开源。

@@ -167,6 +167,15 @@ ContextParade loads built-in skins from `ContextParade.app/Contents/Resources/sk
 
 ---
 
+## Windows Support & DIY Porting
+
+ContextParade currently ships as a native macOS 13+ app. Because the project is **MIT-licensed** and all 8 layered skins (`skins/`), `skin.json` schemas, traffic-light thresholds, holiday schedules, and the universal `progress.json` protocol are 100% platform-agnostic, **Windows users and developers are welcome to build their own Windows version directly on top of this repo** (or submit a PR).
+
+- Read the complete porting spec & ready-to-use AI coding prompt: [`docs/WINDOWS_PORT_GUIDE.md`](docs/WINDOWS_PORT_GUIDE.md)
+- Vote 👍 for an official Windows build or share your community port: [Issue #1](https://github.com/goodgohain365/ContextParade/issues/1)
+
+---
+
 ## License & Credits
 
 - Code and original skin assets are licensed under the [MIT License](LICENSE).
