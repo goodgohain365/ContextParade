@@ -1,0 +1,92 @@
+{
+  "id": "06_mid_autumn",
+  "name": "9-10月 · 玉兔踏祥云奔月",
+  "nameEn": "Sep–Oct · Moon Rabbit on Clouds",
+  "months": [
+    9,
+    10
+  ],
+  "sprite": "body.png",
+  "mountSprite": "cloud.png",
+  "mountBobScale": 0.3,
+  "mountTiltScale": 0.22,
+  "tailSprite": "tail.png",
+  "tailInFront": false,
+  "tailPivotX": 0.602,
+  "tailPivotY": 0.6028,
+  "tailSwingDegrees": 11.5,
+  "tailSwingSpeed": 10.5,
+  "runCycleSpeed": 11.2,
+  "limbLayers": [
+    {
+      "sprite": "leg_front_far.png",
+      "pivotX": 0.7312,
+      "pivotY": 0.41,
+      "swingMinDegrees": -40.0,
+      "swingMaxDegrees": 24.0,
+      "phaseOffset": 0.65,
+      "inFront": false
+    },
+    {
+      "sprite": "leg_hind_far.png",
+      "pivotX": 0.3719,
+      "pivotY": 0.3414,
+      "swingMinDegrees": 38.0,
+      "swingMaxDegrees": -18.0,
+      "phaseOffset": 0.65,
+      "inFront": false
+    },
+    {
+      "sprite": "leg_front_near.png",
+      "pivotX": 0.6875,
+      "pivotY": 0.3581,
+      "swingMinDegrees": -44.0,
+      "swingMaxDegrees": 22.0,
+      "phaseOffset": 0.0,
+      "inFront": true
+    },
+    {
+      "sprite": "leg_hind_near.png",
+      "pivotX": 0.325,
+      "pivotY": 0.3506,
+      "swingMinDegrees": 44.0,
+      "swingMaxDegrees": -20.0,
+      "phaseOffset": 0.0,
+      "inFront": true
+    }
+  ],
+  "spriteHeight": 36,
+  "flipX": false,
+  "bobAmplitude": 2.25,
+  "bobSpeed": 5.6,
+  "tiltDegrees": 3.8,
+  "railColors": [
+    "#6B5CE7",
+    "#B388FF",
+    "#FFD54F"
+  ],
+  "trailColors": [
+    "#FFD54F",
+    "#FFB300",
+    "#FFF3B0",
+    "#CEB5FF"
+  ],
+  "burstColors": [
+    "#FFD54F",
+    "#FFB300",
+    "#FFF3B0",
+    "#B388FF",
+    "#FF8A65"
+  ],
+  "poleCapStyle": "mid_autumn_moon",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🌕",
+  "trailStyle": "osmanthus_moon",
+  "goalStyle": "mid_autumn_moon",
+  "goalSprite": "goal.png",
+  "goalHeight": 56
+}

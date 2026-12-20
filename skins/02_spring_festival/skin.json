@@ -1,0 +1,49 @@
+{
+  "id": "02_spring_festival",
+  "name": "1-2月 · 财神骑锦鲤",
+  "nameEn": "Jan–Feb · Wealth God & Koi",
+  "months": [
+    1,
+    2
+  ],
+  "sprite": "body.png",
+  "tailSprite": "tail.png",
+  "tailPivotX": 0.253,
+  "tailPivotY": 0.386,
+  "tailSwingDegrees": 14.5,
+  "tailSwingSpeed": 11.2,
+  "spriteHeight": 36,
+  "flipX": false,
+  "bobAmplitude": 2.2,
+  "bobSpeed": 5.2,
+  "tiltDegrees": 3.0,
+  "railColors": [
+    "#00A896",
+    "#2EC4B6",
+    "#48CAE4"
+  ],
+  "trailColors": [
+    "#FFD54F",
+    "#FFB300",
+    "#FF3B30",
+    "#FFF3B0"
+  ],
+  "burstColors": [
+    "#FF2E3B",
+    "#FFD54F",
+    "#FF6D00",
+    "#FFF6C4",
+    "#FFB300"
+  ],
+  "poleCapStyle": "treasure_bowl",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🏮",
+  "trailStyle": "coins",
+  "goalStyle": "treasure_bowl",
+  "goalSprite": "goal.png",
+  "goalHeight": 46
+}

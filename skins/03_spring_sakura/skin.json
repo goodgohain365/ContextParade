@@ -1,0 +1,63 @@
+{
+  "id": "03_spring_sakura",
+  "name": "3-4月 · 骑单车追樱花的小猫",
+  "nameEn": "Mar–Apr · Sakura Cycling Cat",
+  "months": [
+    3,
+    4
+  ],
+  "sprite": "body.png",
+  "tailSprite": "tail.png",
+  "tailPivotX": 0.475,
+  "tailPivotY": 0.6731,
+  "tailSwingDegrees": 16.5,
+  "tailSwingSpeed": 12.5,
+  "runCycleSpeed": 6.5,
+  "limbLayers": [
+    {
+      "sprite": "cat_tail.png",
+      "pivotX": 0.4125,
+      "pivotY": 0.4544,
+      "swingMinDegrees": -18.0,
+      "swingMaxDegrees": 10.0,
+      "phaseOffset": 0.85,
+      "inFront": false,
+      "speedMultiplier": 0.52,
+      "syncWithTail": true
+    }
+  ],
+  "spriteHeight": 42,
+  "flipX": false,
+  "bobAmplitude": 2.2,
+  "bobSpeed": 6.5,
+  "tiltDegrees": 2.8,
+  "railColors": [
+    "#FF8FB1",
+    "#FFB7CE",
+    "#8BE098"
+  ],
+  "trailColors": [
+    "#FF8EB4",
+    "#FFB7CE",
+    "#FFD1E2",
+    "#FFE6F0"
+  ],
+  "burstColors": [
+    "#FF8FB1",
+    "#FFB7CE",
+    "#FFD6E4",
+    "#FFF5F8",
+    "#9AE6A0"
+  ],
+  "poleCapStyle": "sakura_tree",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🌸",
+  "trailStyle": "sakura_petals",
+  "goalStyle": "sakura_tree",
+  "goalSprite": "goal.png",
+  "goalHeight": 54
+}

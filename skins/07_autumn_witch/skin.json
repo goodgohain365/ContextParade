@@ -1,0 +1,77 @@
+{
+  "id": "07_autumn_witch",
+  "name": "10-11月 · 骑扫帚的小女巫",
+  "nameEn": "Oct–Nov · Broomstick Witch",
+  "months": [
+    10,
+    11
+  ],
+  "sprite": "body.png",
+  "tailSprite": "tail.png",
+  "tailInFront": false,
+  "tailPivotX": 0.2747,
+  "tailPivotY": 0.2487,
+  "tailSwingDegrees": 10.5,
+  "tailSwingSpeed": 8.6,
+  "runCycleSpeed": 4.4,
+  "flightLiftY": 3.0,
+  "limbLayers": [
+    {
+      "sprite": "cape.png",
+      "pivotX": 0.4355,
+      "pivotY": 0.4893,
+      "swingMinDegrees": -7.5,
+      "swingMaxDegrees": 7.5,
+      "phaseOffset": 0.45,
+      "inFront": false,
+      "speedMultiplier": 1.0,
+      "syncWithTail": true
+    },
+    {
+      "sprite": "cat_tail.png",
+      "pivotX": 0.722,
+      "pivotY": 0.425,
+      "swingMinDegrees": -10.0,
+      "swingMaxDegrees": 14.0,
+      "phaseOffset": -0.2,
+      "inFront": false,
+      "speedMultiplier": 1.0,
+      "syncWithTail": true,
+      "scalePulse": 0.28
+    }
+  ],
+  "spriteHeight": 44,
+  "flipX": false,
+  "bobAmplitude": 2.0,
+  "bobSpeed": 4.4,
+  "tiltDegrees": 2.2,
+  "railColors": [
+    "#7B4AE2",
+    "#C06EFF",
+    "#FF8A3D"
+  ],
+  "trailColors": [
+    "#C06EFF",
+    "#FFD54F",
+    "#FF8A3D",
+    "#FF5252"
+  ],
+  "burstColors": [
+    "#C06EFF",
+    "#FFD54F",
+    "#FF8A3D",
+    "#72F5A8",
+    "#FF5252"
+  ],
+  "poleCapStyle": "pumpkin_lantern",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🧙‍♀️",
+  "trailStyle": "witch_magic",
+  "goalStyle": "pumpkin_lantern",
+  "goalSprite": "goal.png",
+  "goalHeight": 40
+}

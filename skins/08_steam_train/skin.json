@@ -1,0 +1,49 @@
+{
+  "id": "08_steam_train",
+  "name": "全年常驻 · 复古彩虹小火车",
+  "nameEn": "Always On · Retro Rainbow Train",
+  "months": [
+    5,
+    6,
+    8,
+    9,
+    11
+  ],
+  "sprite": "sprite.png",
+  "spriteHeight": 32,
+  "flipX": false,
+  "bobAmplitude": 0.7,
+  "bobSpeed": 9.0,
+  "tiltDegrees": 0.45,
+  "tailSwingSpeed": 9.5,
+  "railColors": [
+    "#D4844A",
+    "#F4B942",
+    "#47B881"
+  ],
+  "trailColors": [
+    "#FFF8E7",
+    "#FF9E80",
+    "#FFD54F",
+    "#80CBC4",
+    "#90CAF9"
+  ],
+  "burstColors": [
+    "#FFD54F",
+    "#FF8A65",
+    "#47B881",
+    "#64B5F6",
+    "#FFF8E7"
+  ],
+  "poleCapStyle": "train_station",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🚂",
+  "trailStyle": "steam_train",
+  "goalStyle": "train_station",
+  "goalSprite": "goal.png",
+  "goalHeight": 58
+}

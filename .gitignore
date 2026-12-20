@@ -1,0 +1,26 @@
+# Build & packaging outputs
+bin/
+build/
+dist/
+*.app/
+*.dmg
+*.sha256
+*.zip
+*.tgz
+*.log
+
+# Local handoff & scratch files
+HANDOFF.md
+__pycache__/
+*.pyc
+preview_*.png
+tmp/
+*.tmp
+
+# macOS & editor noise
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*~

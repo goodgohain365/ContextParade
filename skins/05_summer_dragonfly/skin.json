@@ -1,0 +1,60 @@
+{
+  "id": "05_summer_dragonfly",
+  "name": "7-8月 · 蓝绿琉璃蜻蜓",
+  "nameEn": "Jul–Aug · Azure Glass Dragonfly",
+  "months": [
+    7,
+    8
+  ],
+  "sprite": "body.png",
+  "tailSprite": "tail.png",
+  "tailInFront": false,
+  "tailPivotX": 0.6643,
+  "tailPivotY": 0.4333,
+  "tailSwingDegrees": 7.5,
+  "tailSwingSpeed": 22.0,
+  "tailFlapMode": "wing_flap",
+  "frontWingSprite": "wing_front.png",
+  "frontWingPivotX": 0.5857,
+  "frontWingPivotY": 0.3881,
+  "abdomenSprite": "abdomen.png",
+  "abdomenPivotX": 0.5229,
+  "abdomenPivotY": 0.2156,
+  "abdomenDipDegrees": 21.0,
+  "abdomenDipPeriod": 1.85,
+  "flightLiftY": 4.3,
+  "spriteHeight": 24,
+  "flipX": false,
+  "bobAmplitude": 1.2,
+  "bobSpeed": 5.8,
+  "tiltDegrees": 1.6,
+  "railColors": [
+    "#2EBB7E",
+    "#26C6DA",
+    "#4FC3F7"
+  ],
+  "trailColors": [
+    "#80F4E8",
+    "#4FC3F7",
+    "#FFF59D",
+    "#B9F6CA"
+  ],
+  "burstColors": [
+    "#FF85A2",
+    "#FFB7CE",
+    "#4FC3F7",
+    "#69F0AE",
+    "#FFF176"
+  ],
+  "poleCapStyle": "lotus_pond",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🪷",
+  "trailStyle": "lotus_dewdrops",
+  "goalStyle": "lotus_pond",
+  "goalSprite": "goal.png",
+  "goalHeight": 49
+}

@@ -1,0 +1,55 @@
+{
+  "id": "04_dragon_boat",
+  "name": "农历端午 · 赛龙舟",
+  "nameEn": "Dragon Boat · Racing Crew",
+  "months": [
+    5,
+    6
+  ],
+  "sprite": "body.png",
+  "tailSprite": "tail.png",
+  "tailInFront": true,
+  "tailPivotX": 0.3299,
+  "tailPivotY": 0.4023,
+  "tailCloneOffsetsX": [
+    0.0,
+    0.1257,
+    0.2514
+  ],
+  "tailSwingDegrees": 15.5,
+  "tailSwingSpeed": 10.5,
+  "spriteHeight": 40,
+  "flipX": false,
+  "bobAmplitude": 2.0,
+  "bobSpeed": 5.8,
+  "tiltDegrees": 2.2,
+  "railColors": [
+    "#00A896",
+    "#2EC4B6",
+    "#FFD166"
+  ],
+  "trailColors": [
+    "#FFFFFF",
+    "#B8F2E6",
+    "#48CAE4",
+    "#FFE082"
+  ],
+  "burstColors": [
+    "#00C49A",
+    "#48CAE4",
+    "#FFD166",
+    "#FF4D4F",
+    "#FFFFFF"
+  ],
+  "poleCapStyle": "dragon_boat_flag",
+  "noseGlow": false,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact",
+  "menuIcon": "🐉",
+  "trailStyle": "water_ripples",
+  "goalStyle": "dragon_boat_flag",
+  "goalSprite": "goal.png",
+  "goalHeight": 52
+}

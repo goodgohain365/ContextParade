@@ -1,0 +1,87 @@
+{
+  "id": "01_christmas",
+  "name": "12月 · 圣诞老人驯鹿雪橇",
+  "nameEn": "Dec · Santa & Reindeer Sleigh",
+  "months": [
+    12
+  ],
+  "sprite": "body.png",
+  "runCycleSpeed": 11.8,
+  "limbLayers": [
+    {
+      "sprite": "hat_tail.png",
+      "pivotX": 0.2062,
+      "pivotY": 0.9144,
+      "swingMinDegrees": -11.0,
+      "swingMaxDegrees": 4.5,
+      "speedMultiplier": 0.88,
+      "phaseOffset": -1.15,
+      "inFront": false
+    },
+    {
+      "sprite": "leg_hind_far.png",
+      "pivotX": 0.72,
+      "pivotY": 0.2252,
+      "swingMinDegrees": 36.0,
+      "swingMaxDegrees": -18.0,
+      "phaseOffset": 0.72,
+      "inFront": false
+    },
+    {
+      "sprite": "leg_front_far.png",
+      "pivotX": 0.895,
+      "pivotY": 0.2568,
+      "swingMinDegrees": -44.0,
+      "swingMaxDegrees": 12.0,
+      "phaseOffset": 0.72,
+      "inFront": false
+    },
+    {
+      "sprite": "leg_hind_near.png",
+      "pivotX": 0.695,
+      "pivotY": 0.2387,
+      "swingMinDegrees": 44.0,
+      "swingMaxDegrees": -5.0,
+      "phaseOffset": 0.0,
+      "inFront": true
+    },
+    {
+      "sprite": "leg_front_near.png",
+      "pivotX": 0.845,
+      "pivotY": 0.2252,
+      "swingMinDegrees": -40.0,
+      "swingMaxDegrees": 18.0,
+      "phaseOffset": 0.0,
+      "inFront": true
+    }
+  ],
+  "spriteHeight": 39,
+  "flipX": false,
+  "bobAmplitude": 1.15,
+  "bobSpeed": 5.5,
+  "tiltDegrees": 1.45,
+  "railColors": [
+    "#78C2F0",
+    "#BCE6FF",
+    "#F0F9FF"
+  ],
+  "trailColors": [
+    "#FFE57F",
+    "#80D8FF",
+    "#FFFFFF",
+    "#FF8A80"
+  ],
+  "burstColors": [
+    "#FF5252",
+    "#FFD740",
+    "#69F0AE",
+    "#40C4FF",
+    "#FF80AB"
+  ],
+  "poleCapStyle": "snow",
+  "noseGlow": true,
+  "redBadgeText": "换新对话",
+  "redBadgeTextEn": "New Chat",
+  "yellowHintText": "可 /compact",
+  "yellowHintTextEn": "/compact"
+}
